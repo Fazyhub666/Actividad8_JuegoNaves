@@ -1,0 +1,9 @@
+## [1.0.0] - 2026-11-19
+
+### Agregado
+- Juego de naves en main.cpp
+- Evidencia del programa corriendo en la terminal en "combate_consola.png"
+- .gitignore
+- README.md
+- LICENSE MIT
+- CHANGELOG.md
