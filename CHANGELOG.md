@@ -1,3 +1,14 @@
+## [2.0.0] - 2026-11-19
+
+### Actualizado
+- README.md
+
+## [1.2.0] - 2026-11-19
+
+### Agregado
+- Manual de usuario v1.0.0 en formato pdf
+- Manual del programador v1.0.0 en formato pdf
+
 ## [1.1.0] - 2026-11-19
 
 ### Agregado
