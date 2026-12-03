@@ -1,3 +1,8 @@
+## [2.1.0] - 2026-12-03
+
+### Corregido
+-Informe APA V7 v1.1.0
+
 ## [2.0.0] - 2026-11-19
 
 ### Actualizado
